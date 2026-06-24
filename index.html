@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>UI Programming Project</title>
+		<link href="assets/css/screen.css" rel="stylesheet" text="text/css">
+		
+		<link rel="manifest" href="manifest.json">
+	</head>
+	<body background="assets/img/backgroundHTML.png">
+
+
+		<form name="nameForm" onsubmit="formTrigger()">
+			Enter Your Name: <input type="text" name="name">
+			<input type="submit" value="Submit">
+		</form>
+
+		
+		<section class="window">
+			<h1>Game</h1>
+			<canvas id="gameCanvasScreen" width="1200" height="700"></canvas>
+		</section>
+		
+		<table>
+			<tbody>
+				<tr>
+					<td>&nbsp;</td>
+					<td><button onmousedown="clickDpadYellow()" onmouseup="clickableDpadReleased()" class="button yellow round">U</button></td>
+					<td>&nbsp;</td>
+				</tr>
+				<tr>
+					<td><button onmousedown="clickDpadBlue()" onmouseup="clickableDpadReleased()" class="button blue round">L</button></td>
+					<td>&nbsp;</td>
+					<td><button onmousedown="clickDpadRed()" onmouseup="clickableDpadReleased()" class="button red round">R</button></td>
+					<td>&nbsp;</td>
+					<td><button onmousedown="clickDpadOrangeU()" onmouseup="clickableDpadReleased()" class="button orange round undo floatRight">Undo</button></td>
+					<td><button onmousedown="clickDpadOrangeR()" onmouseup="clickableDpadReleased()" class="button orange round restart floatRight">Restart</button></td>
+					<td><button onmousedown="clickDpadOrangeEsc()" onmouseup="clickableDpadReleased()" class="button orange round pause floatRight">Pause</button></td>
+				</tr>
+				<tr>
+					<td>&nbsp;</td>
+					<td><button onmousedown="clickDpadGreen()" onmouseup="clickableDpadReleased()" class="button green round">D</button></td>
+					<td>&nbsp;</td>
+				</tr>
+				<tr>
+			</tbody>
+		</table>
+		
+		<div id="modal">
+			<div class="modalInfo">
+			<span class="close">&times;</span>
+			<p> Previous Game Data Found...</p>
+			<code class="saveData"></code>
+			<p>Do you want to reload the previous game (clicking "Start Fresh" will delete said data)?</p>
+			<button class="dataAccept">Reload Previous Game</button><button class="dataReject">Start Fresh</button>
+			</div>
+		</div>
+		
+	</body>
+	<script src="assets/js/declareVariables.js"></script>
+	<script src="assets/js/dataStorage.js"></script>
+	<script src="assets/js/mainMenu.js"></script>
+	<script src="assets/js/objectSprites.js"></script>
+	<script src="assets/js/levelGenerator.js"></script>
+	<script src="assets/js/pauseMenu.js"></script>
+	<script src="assets/js/gameplay.js"></script>
+</html>

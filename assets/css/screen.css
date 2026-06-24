@@ -1,0 +1,94 @@
+section.window{
+	text-align: center;
+}
+
+canvas{
+	width: 65%;
+	height: 65%;
+	display: inline;
+	outline: 4px solid black;
+	margin: auto;
+	/*
+	max-width: 50vw; /* 1000vw 
+	max-height: 50vh; /* 700vh 
+	*/
+	background-color: lime; /* Make a Greenscreen for the Background of the Game */
+}
+
+body{
+	background-repeat: no-repeat;	
+}
+
+div#modal{
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%; 
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+}
+
+.modalInfo {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 50%;
+}
+
+/* D-Pad */
+.button {
+	background-color: #000000;
+	border: solid;
+	box-shadow: 0 9px#505050;
+	padding: 10px;
+	text-align: center;
+	font-size: 28px;
+	user-select: none;
+}
+
+.button:hover {
+	background-color: #3F3F3F;
+}
+
+.button:active {
+	box-shadow: 0 5px #3D3D3D;
+	transform: translateY(5px);
+}
+
+.pressed{
+	box-shadow: 0 5px #3D3D3D;
+	transform: translateY(5px);    
+}
+
+.red {
+	color: #FF0000;
+}
+
+.green {
+	color: #00FF00;
+}
+
+.blue {
+	color: #0000FF;
+}
+
+.yellow {
+	color: #FFFF00;
+}
+
+.orange {
+	color: #FFA500;
+}
+
+.round {
+	border-radius: 20%;
+}
+
+.floatRight {
+	text-align: right;
+}

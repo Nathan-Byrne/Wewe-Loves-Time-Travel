@@ -1,0 +1,32 @@
+{
+  "name": "Wewe Love TimeTravel",
+  "short_name": "Wewe",
+  "lang": "en-GB",
+  "display": "standalone",
+  "orientation": "landscape-primary",
+  "background_color": "gray",
+  "theme_color": "gray",
+  "start_url": "/Nathan_Byrne_C00281281-UI-Programming-Module-Project/index.html",
+  "scope": "/Nathan_Byrne_C00281281-UI-Programming-Module-Project/",
+  "icons": [{
+      "src": "/Nathan_Byrne_C00281281-UI-Programming-Module-Project/assets/img/iconImgs/iconImg192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }, {
+      "src": "/Nathan_Byrne_C00281281-UI-Programming-Module-Project/assets/img/iconImgs/iconImg256x256.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },{
+      "src": "/Nathan_Byrne_C00281281-UI-Programming-Module-Project/assets/img/iconImgs/iconImg384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }, {
+      "src": "/Nathan_Byrne_C00281281-UI-Programming-Module-Project/assets/img/iconImgs/iconImg512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }]
+}
